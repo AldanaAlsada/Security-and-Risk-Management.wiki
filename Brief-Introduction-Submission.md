@@ -1,4 +1,4 @@
-# Brief Introduction Submission# 
+# Brief Introduction Submission
 
 Hi, my name is Al-Dana Al-Sada — I prefer being called Dana!
 
